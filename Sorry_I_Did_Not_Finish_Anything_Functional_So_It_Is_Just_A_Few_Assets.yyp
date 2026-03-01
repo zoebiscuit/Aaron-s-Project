@@ -1,0 +1,46 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Sorry_I_Did_Not_Finish_Anything_Functional_So_It_Is_Just_A_Few_Assets",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":0,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Incomplete Assets","folderPath":"folders/Incomplete Assets.yy","name":"Incomplete Assets","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Incomplete Assets/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sounds","folderPath":"folders/Incomplete Assets/Sounds.yy","name":"Sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Incomplete Assets/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2024.14.3.217",
+  },
+  "name":"Sorry_I_Did_Not_Finish_Anything_Functional_So_It_Is_Just_A_Few_Assets",
+  "resources":[
+    {"id":{"name":"oDirtBlock","path":"objects/oDirtBlock/oDirtBlock.yy",},},
+    {"id":{"name":"oPlaceholderObject","path":"objects/oPlaceholderObject/oPlaceholderObject.yy",},},
+    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scScriptPlaceholder","path":"scripts/scScriptPlaceholder/scScriptPlaceholder.yy",},},
+    {"id":{"name":"scVisualGMLScriptPlaceholder","path":"scripts/scVisualGMLScriptPlaceholder/scVisualGMLScriptPlaceholder.yy",},},
+    {"id":{"name":"soSuspense","path":"sounds/soSuspense/soSuspense.yy",},},
+    {"id":{"name":"soUnderground","path":"sounds/soUnderground/soUnderground.yy",},},
+    {"id":{"name":"sDirtBlock","path":"sprites/sDirtBlock/sDirtBlock.yy",},},
+    {"id":{"name":"sPlaceholderSprite","path":"sprites/sPlaceholderSprite/sPlaceholderSprite.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}
